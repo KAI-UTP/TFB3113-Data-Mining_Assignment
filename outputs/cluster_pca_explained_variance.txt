@@ -1,0 +1,1 @@
+PCA explained variance ratio: PC1=0.3865, PC2=0.1740, total=0.5605

@@ -1,0 +1,1 @@
+HighRevenue threshold (75th percentile of total_revenue) = 968.97
