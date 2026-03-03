@@ -100,7 +100,7 @@ def save_plot(fig, filename: str):
 
 
 # =========================
-# Visualization helpers
+# Visualization
 # =========================
 def plot_histograms(df: pd.DataFrame, cols: list[str]):
     for c in cols:
